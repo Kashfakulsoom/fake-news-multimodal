@@ -1,0 +1,24 @@
+# Data
+data/
+images/
+
+# Model weights
+*.bin
+*.pt
+*.pth
+bert_finetuned/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
